@@ -1,0 +1,208 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TestConsole/1.0.0": {
+        "dependencies": {
+          "CryptoPro.Net.Security": "2025.7.21",
+          "CryptoPro.Security.Cryptography": "2025.7.21",
+          "CryptoPro.Security.Cryptography.Pkcs": "2025.7.21",
+          "CryptoPro.Security.Cryptography.Xml": "2025.7.21"
+        },
+        "runtime": {
+          "TestConsole.dll": {}
+        }
+      },
+      "CryptoPro.Net.Security/2025.7.21": {
+        "dependencies": {
+          "CryptoPro.Security.Cryptography": "2025.7.21"
+        },
+        "runtimeTargets": {
+          "runtimes/linux-x64/lib/net8.0/CryptoPro.Net.Security.dll": {
+            "rid": "linux-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "2025.7.21.0",
+            "fileVersion": "2025.7.21.0"
+          },
+          "runtimes/linux-x64/lib/net8.0/CryptoPro.Security.Cryptography.dll": {
+            "rid": "linux-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "2025.7.21.0",
+            "fileVersion": "2025.7.21.0"
+          },
+          "runtimes/win-x64/lib/net8.0/CryptoPro.Net.Security.dll": {
+            "rid": "win-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "2025.7.21.0",
+            "fileVersion": "2025.7.21.0"
+          },
+          "runtimes/win-x64/lib/net8.0/CryptoPro.Security.Cryptography.dll": {
+            "rid": "win-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "2025.7.21.0",
+            "fileVersion": "2025.7.21.0"
+          }
+        }
+      },
+      "CryptoPro.Security.Cryptography/2025.7.21": {},
+      "CryptoPro.Security.Cryptography.Pkcs/2025.7.21": {
+        "dependencies": {
+          "CryptoPro.Security.Cryptography": "2025.7.21",
+          "System.Security.Cryptography.Pkcs": "9.0.1"
+        },
+        "runtimeTargets": {
+          "runtimes/linux-x64/lib/net8.0/CryptoPro.Security.Cryptography.Pkcs.dll": {
+            "rid": "linux-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "2025.7.21.0",
+            "fileVersion": "2025.7.21.0"
+          },
+          "runtimes/win-x64/lib/net8.0/CryptoPro.Security.Cryptography.Pkcs.dll": {
+            "rid": "win-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "2025.7.21.0",
+            "fileVersion": "2025.7.21.0"
+          }
+        }
+      },
+      "CryptoPro.Security.Cryptography.Xml/2025.7.21": {
+        "dependencies": {
+          "CryptoPro.Security.Cryptography": "2025.7.21",
+          "System.Security.Cryptography.Xml": "9.0.1"
+        },
+        "runtimeTargets": {
+          "runtimes/linux-x64/lib/net8.0/CryptoPro.Security.Cryptography.Xml.dll": {
+            "rid": "linux-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "2025.7.21.0",
+            "fileVersion": "2025.7.21.0"
+          },
+          "runtimes/win-x64/lib/net8.0/CryptoPro.Security.Cryptography.Xml.dll": {
+            "rid": "win-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "2025.7.21.0",
+            "fileVersion": "2025.7.21.0"
+          }
+        }
+      },
+      "Microsoft.Bcl.Cryptography/9.0.1": {
+        "dependencies": {
+          "System.Formats.Asn1": "9.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Bcl.Cryptography.dll": {
+            "assemblyVersion": "9.0.0.1",
+            "fileVersion": "9.0.124.61010"
+          }
+        }
+      },
+      "System.Formats.Asn1/9.0.1": {
+        "runtime": {
+          "lib/net8.0/System.Formats.Asn1.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.124.61010"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/9.0.1": {
+        "dependencies": {
+          "Microsoft.Bcl.Cryptography": "9.0.1",
+          "System.Formats.Asn1": "9.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.124.61010"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.124.61010"
+          }
+        }
+      },
+      "System.Security.Cryptography.Xml/9.0.1": {
+        "dependencies": {
+          "Microsoft.Bcl.Cryptography": "9.0.1",
+          "System.Security.Cryptography.Pkcs": "9.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.Xml.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.124.61010"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TestConsole/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CryptoPro.Net.Security/2025.7.21": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s/t9BeiBds6emKsT2HRRnedWzCGGjZfze2kt4SyVq+fGDgqFj7aohShDZySnHekt69nZ02V6A9hvPl3gXMl80w==",
+      "path": "cryptopro.net.security/2025.7.21",
+      "hashPath": "cryptopro.net.security.2025.7.21.nupkg.sha512"
+    },
+    "CryptoPro.Security.Cryptography/2025.7.21": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NrRmxh+hOOdJw+OZJvoT7gUQ9sNBFOBnw/scJ70r0oaKKBMUl2Xtwh6w+oUWqfVKeQmKMIN2uk327oVOSbqGaw==",
+      "path": "cryptopro.security.cryptography/2025.7.21",
+      "hashPath": "cryptopro.security.cryptography.2025.7.21.nupkg.sha512"
+    },
+    "CryptoPro.Security.Cryptography.Pkcs/2025.7.21": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CTyWjBzF/B/XbYVxzJPEnDeZ4uRausPl75iCyOlEAARPfH8NapRWYm7GwStxEq526GA/f1oVoFb74j7neOaR0w==",
+      "path": "cryptopro.security.cryptography.pkcs/2025.7.21",
+      "hashPath": "cryptopro.security.cryptography.pkcs.2025.7.21.nupkg.sha512"
+    },
+    "CryptoPro.Security.Cryptography.Xml/2025.7.21": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lsjq5zMMqgQvWLDyJ8jI8ZfJcq5JX5WurkriSvuNiwksSl4iZzu4y6i1/dL6ySU6j7LOSSNvjyjC2GklxzMPEA==",
+      "path": "cryptopro.security.cryptography.xml/2025.7.21",
+      "hashPath": "cryptopro.security.cryptography.xml.2025.7.21.nupkg.sha512"
+    },
+    "Microsoft.Bcl.Cryptography/9.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U/tCi1nw6aflfp+H6Hzwgt+CIHx0PoKKOTF7wNaxIg3EgfzqV+DtUantwRNifRu0Hm0W3xnxZ0hOVZVoORLAyQ==",
+      "path": "microsoft.bcl.cryptography/9.0.1",
+      "hashPath": "microsoft.bcl.cryptography.9.0.1.nupkg.sha512"
+    },
+    "System.Formats.Asn1/9.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-efRn3TXUx2aWG4yOjD5jxTYlPy4Pz/8fiwYBtIpVb/+ySsNA9PFWFd3M3MdcRx1XjpYtj5QSXGm8XnGCeh7dSA==",
+      "path": "system.formats.asn1/9.0.1",
+      "hashPath": "system.formats.asn1.9.0.1.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/9.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-782UEbbkZE5tiYYsUQWn4VuzJCvpJRp3umlC9oEELyWZAB1swMZr/KMlJN/0+BSVolYt9OnbOKqWbcoHbdpIeg==",
+      "path": "system.security.cryptography.pkcs/9.0.1",
+      "hashPath": "system.security.cryptography.pkcs.9.0.1.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Xml/9.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eFRm7+6IALzJ5PY44K+IxQ//nvNHjV852UfEJpHSAlyZ8jqI1lU/qtNEcJDkPj7E3tischIpcSlAFtp2UBvL+w==",
+      "path": "system.security.cryptography.xml/9.0.1",
+      "hashPath": "system.security.cryptography.xml.9.0.1.nupkg.sha512"
+    }
+  }
+}
